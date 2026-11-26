@@ -307,7 +307,7 @@
  <objectgroup id="8" name="Back">
   <object id="38" name="TileData" x="192" y="336" width="16" height="16">
    <properties>
-    <property name="TouchAction" value="Spiderbuttons.BETAS_Action NPCMessage handwrittenhello.dbda_CatKing &quot;String\\StringsFromMaps:handwrittenhello.dbda_Cannery.6/Strings\\StringsFromMaps:handwrittenhello.dbda_Cannery.7&quot;"/>
+    <property name="TouchAction" value="Spiderbuttons.BETAS_TriggerAction handwrittenhello.dbda_CatKingThrone"/>
    </properties>
   </object>
  </objectgroup>

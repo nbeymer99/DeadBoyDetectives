@@ -20,16 +20,16 @@
 			"{{ModId}}_LockedDoor": "{{i18n:LockedDoor}}",
 			
 			// backpack (TBA)
-			"{{ModId}}_Backpack.1": "{{i18n:_Backpack.1}}",
-			"{{ModId}}_Backpack.2": "{{i18n:_Backpack.2}}",
-			"{{ModId}}_Backpack.3": "{{i18n:_Backpack.3}}",
-			"{{ModId}}_Backpack.4": "{{i18n:_Backpack.4}}",
-			"{{ModId}}_Backpack.5": "{{i18n:_Backpack.5}}",
-			"{{ModId}}_Backpack.6": "{{i18n:_Backpack.6}}",
-			"{{ModId}}_Backpack.7": "{{i18n:_Backpack.7}}",
-			"{{ModId}}_Backpack.8": "{{i18n:_Backpack.8}}",
-			"{{ModId}}_Backpack.9": "{{i18n:_Backpack.7}}",
-			"{{ModId}}_Backpack.10": "{{i18n:_Backpack.8}}",
+			"{{ModId}}_Backpack.1": "{{i18n:Backpack.1}}",
+			"{{ModId}}_Backpack.2": "{{i18n:Backpack.2}}",
+			"{{ModId}}_Backpack.3": "{{i18n:Backpack.3}}",
+			"{{ModId}}_Backpack.4": "{{i18n:Backpack.4}}",
+			"{{ModId}}_Backpack.5": "{{i18n:Backpack.5}}",
+			"{{ModId}}_Backpack.6": "{{i18n:Backpack.6}}",
+			"{{ModId}}_Backpack.7": "{{i18n:Backpack.7}}",
+			"{{ModId}}_Backpack.8": "{{i18n:Backpack.8}}",
+			"{{ModId}}_Backpack.9": "{{i18n:Backpack.7}}",
+			"{{ModId}}_Backpack.10": "{{i18n:Backpack.8}}",
 			
 			// cannery - done
 			"{{ModId}}_Cannery.1": "{{i18n:Cannery.1}}",

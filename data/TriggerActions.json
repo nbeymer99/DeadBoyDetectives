@@ -178,6 +178,15 @@
 					"Spiderbuttons.BETAS_WarpFarmer handwrittenhello.dbda_CrystalAndNiko 37 11 2"
 				]
 			},
+			// cat king throne message
+			"{{ModId}}_CatKingThrone": {
+				"Id": "{{ModId}}_CatKingThrone",
+				"Trigger": "Manual",
+				"Condition": "Spiderbuttons.BETAS_NPC_NEAR_PLAYER Current 6 {{ModId}}_CatKing",
+				"Actions": [
+					"Spiderbuttons.BETAS_DialogueBox {{ModId}}_CatKing Strings/StringsFromMaps:{{ModId}}_Cannery.7"
+				]
+			},
 			
 			// warp LNF -> DBDA
 			"{{ModId}}_WarpLNFtoAgency": {
